@@ -15,8 +15,6 @@
 ### 🚀 About Me
 - 💻 **Software Developer Co-op (SRE)** alum at **RBC**, where I built **LangGraph** multi-agent workflows, **GraphQL MCP servers**, and **OpenShift/Kubernetes** observability solutions.
 - 🏆 Awarded the **Innovation Pioneer Prize** in the RBC Student Challenge for designing an agentic incident remediation and prediction system using **Elastic MCP** and ML.
-- 🌱 Currently expanding my full-stack toolkit with **React** alongside **FastAPI**, **MCP**, and distributed systems.
-- 🤝 **Co-President** of Guelph Women in Computer Science (**GWiCS**) and **Events Coordinator / Hackathon Judge** for **GDG Guelph**.
 - 🎓 Honours B.Comp in Computer Science (Co-op) with a Minor in Political Science — interested in where software reliability, AI tooling, and public policy intersect.
 
 ---
@@ -42,9 +40,3 @@
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,elasticsearch,vscode,figma" alt="Databases and Tools" />
 </p>
-
----
-
-### 📌 Featured Focus Areas
-- **Agentic AI & MCP Tooling:** Multi-agent orchestration, tool execution layers, and secure LLM integrations.
-- **Site Reliability & Observability:** Automated incident triage, log analytics, and containerized microservices[cite: 1].
