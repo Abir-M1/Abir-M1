@@ -15,7 +15,7 @@
 ### 🚀 About Me
 - 💻 **Software Developer Co-op (SRE)** alum at **RBC**, where I built **LangGraph** multi-agent workflows, **GraphQL MCP servers**, and **OpenShift/Kubernetes** observability solutions.
 - 🏆 Awarded the **Innovation Pioneer Prize** in the RBC Student Challenge for designing an agentic incident remediation and prediction system using **Elastic MCP** and ML.
-- 🎓 Honours B.Comp in Computer Science (Co-op) with a Minor in Political Science — interested in where software reliability, AI tooling, and public policy intersect.
+- 🎓 Honours B.Comp in Computer Science (Co-op) with a Minor in Political Science, interested in where software reliability, AI tooling, and public policy intersect.
 
 ---
 
